@@ -1,4 +1,4 @@
-# How to design your array?    
+
 ![cover portrait: how to design your array? ](attachment:3a58b14d-0fd1-4821-b51d-af63ce1184dc:tutorial_0.png)
 
 This is an instruction on how to design your own “**the array**”. 
